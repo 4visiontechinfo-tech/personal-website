@@ -8,6 +8,7 @@ import {
   FiMapPin,
   FiPhone,
   FiGithub,
+  FiInstagram,
   FiLinkedin,
 } from "react-icons/fi";
 import { BRAND, NAV_LINKS } from "@/lib/data";
@@ -131,6 +132,15 @@ export default function Footer() {
               </button>
             </form>
             <div className="mt-5 flex gap-3">
+              <a
+                href={BRAND.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/80 hover:bg-white/10"
+              >
+                <FiInstagram size={18} />
+              </a>
               <a
                 href={BRAND.linkedin}
                 target="_blank"
