@@ -89,7 +89,11 @@ export default function AboutPage() {
                   alt={f.name}
                   fill
                   priority={f.name === "Muhammad Ayaz Aslam"}
-                  className="object-cover object-top"
+                  className={
+                    f.image?.includes("ceo.jpeg")
+                      ? "object-cover object-[center_12%] scale-[1.45] origin-top"
+                      : "object-cover object-top"
+                  }
                   sizes="144px"
                 />
               </div>
