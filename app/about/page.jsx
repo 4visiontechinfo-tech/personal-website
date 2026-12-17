@@ -57,7 +57,7 @@ export default function AboutPage() {
               name: "Muhammad Ayaz Aslam",
               role: "CEO",
               text: "Company vision, product direction, and leadership, aligning engineering and business around clear delivery.",
-              image: "/images/ayaz.jpeg",
+              image: "/images/ceo.jpeg",
               initials: "AA",
             },
             {
